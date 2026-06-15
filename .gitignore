@@ -1,0 +1,17 @@
+# Секреты
+.env
+
+# База данных
+*.db
+*.sqlite3
+
+# Python
+__pycache__/
+*.pyc
+venv/
+env/
+.idea/
+
+# Медиа (сгенерированные графики)
+*.png
+*.jpg
