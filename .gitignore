@@ -1,6 +1,9 @@
 # Секреты
 .env
 
+.project_snapshots
+project_snapshot.py
+
 # База данных
 *.db
 *.sqlite3
